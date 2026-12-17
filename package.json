@@ -1,0 +1,17 @@
+{
+  "name": "my-wordbomb-bot",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env --import tsx bot.ts"
+  },
+  "dependencies": {
+    "@wordbombio/sdk": "^5.3.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2"
+  }
+}
