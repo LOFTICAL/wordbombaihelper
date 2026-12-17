@@ -1,6 +1,6 @@
 # My Word Bomb villain bot
 
-A [Word Bomb](https://wordbomb.io) bot that plays by itself and chats as a cartoon villain using Groq AI.
+A [Word Bomb](https://wordbomb.io) bot that plays by itself and chats as a dictionary helper using Groq AI.
 
 ## Run
 
